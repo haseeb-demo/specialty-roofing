@@ -1,0 +1,95 @@
+{
+  "longitude": -119.7740666,
+  "input_id": "59fd4812-860f-4b5d-a6ff-8f8dd8e820fe",
+  "link": "https://www.google.com/maps/place/Specialty+Roofing/data=!4m7!3m6!1s0x8094429637349c03:0xb83de7dba8cb339a!8m2!3d36.8592942!4d-119.7740666!16s%2Fg%2F1tm29xyl!19sChIJA5w0N5ZClIARmjPLqNvnPbg?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
+  "cid": "13276022207173833626",
+  "title": "Specialty Roofing",
+  "categories": [
+    "Roofing contractor"
+  ],
+  "category": "Roofing contractor",
+  "address": "8491 N Fisher Ave, Fresno, CA 93720",
+  "open_hours": {
+    "Friday": [
+      "9 AM–7 PM"
+    ],
+    "Monday": [
+      "9 AM–7 PM"
+    ],
+    "Saturday": [
+      "9 AM–7 PM"
+    ],
+    "Sunday": [
+      "Closed"
+    ],
+    "Thursday": [
+      "9 AM–7 PM"
+    ],
+    "Tuesday": [
+      "9 AM–7 PM"
+    ],
+    "Wednesday": [
+      "9 AM–7 PM"
+    ]
+  },
+  "popular_times": {},
+  "web_site": "",
+  "phone": "(559) 449-1514",
+  "plus_code": "V65G+P9 Fresno, California",
+  "review_count": 0,
+  "review_rating": 0,
+  "reviews_per_rating": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 0
+  },
+  "latitude": 36.8592942,
+  "longtitude": -119.7740666,
+  "status": "",
+  "description": "",
+  "reviews_link": "",
+  "thumbnail": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=Wx6r6U2RM0fLGqH_H5qJSQ&cb_client=search.gws-prod.grass&w=408&h=240&yaw=253.227&pitch=0&thumbfov=100",
+  "timezone": "America/Los_Angeles",
+  "price_range": "",
+  "data_id": "0x8094429637349c03:0xb83de7dba8cb339a",
+  "street_view_url": "",
+  "place_id": "ChIJA5w0N5ZClIARmjPLqNvnPbg",
+  "images": [],
+  "reservations": null,
+  "order_online": null,
+  "menu": {
+    "link": "",
+    "source": ""
+  },
+  "owner": {
+    "id": "",
+    "name": "Specialty Roofing (Owner)",
+    "link": ""
+  },
+  "complete_address": {
+    "borough": "",
+    "street": "8491 N Fisher Ave",
+    "city": "Fresno",
+    "postal_code": "93720",
+    "state": "California",
+    "country": "US"
+  },
+  "credit_cards_accepted": null,
+  "about": [
+    {
+      "id": "accessibility",
+      "name": "Accessibility",
+      "options": [
+        {
+          "name": "Wheelchair accessible parking lot",
+          "enabled": true
+        }
+      ]
+    }
+  ],
+  "user_reviews": [],
+  "user_reviews_extended": null,
+  "emails": null
+}
